@@ -1,7 +1,7 @@
 # Saheed Olaide
 
 **Principal Systems Architect & Technical Operator**  
-Designing on-device Apple Silicon quantization runtimes, distributed tailnet device meshes, and high-trust edge cloud infrastructure.
+Designing on-device Apple Silicon quantization runtimes, distributed tailnet device meshes, and high-trust edge cloud infrastructure (43 public architecture specs across 49 canonical systems).
 
 [Portfolio](https://sirsahol.github.io) · [Hugging Face](https://huggingface.co/SirSahOl) · [LinkedIn](https://www.linkedin.com/in/zahyd/)
 
@@ -9,17 +9,25 @@ Designing on-device Apple Silicon quantization runtimes, distributed tailnet dev
 
 ### Core Technical Focus
 
-- **On-Device ML & Model Quantization** — Author of [`mlx-foundry`](https://github.com/SirSahOl/mlx-foundry), an automated CLI pipeline for converting, benchmarking, and publishing 4-bit, 8-bit, and 16-bit MLX and Google AI Edge LiteRT models. Maintain a verified corpus of [90+ open-weight models](https://huggingface.co/SirSahOl) on Hugging Face Hub.
-- **Background OS Automation & Local Tooling** — Architect of [macOS Virtual Display Grounder](https://sirsahol.github.io/projects/silicon-grounder), introducing single-device virtual display coexistence to run autonomous GUI agents in isolation without mouse cursor hijacking.
-- **Production Edge Infrastructure** — Architect of [Hardened Edge Enclave & Cloudflare Relay](https://sirsahol.github.io/projects/platform-core), consolidating control plane services on an isolated bridge network behind Cloudflare Anycast edge shields with transactional outbox billing.
-- **Distributed Agent Control Planes** — Author of [Distributed Device Mesh](https://sirsahol.github.io/projects/device-mesh) and parameterized skill resolution engines, synchronizing multi-node environments over Tailscale with HMAC approval gates.
-- **Frontier Model Evaluation** — Maintainer of [`ai-benchmark-tracker`](https://github.com/sirsahol/ai-benchmark-tracker), tracking 32 frontier models across 16 canonical benchmarks with a live [interactive dashboard](https://sirsahol.github.io/ai-benchmark-tracker).
+- **On-Device ML & Model Evaluation** — [MLX Foundry](https://sirsahol.github.io/projects/mlx-foundry), [AI Benchmark Tracker](https://sirsahol.github.io/projects/ai-benchmark-tracker): mlx-foundry delivers automated 4-bit, 8-bit, and 16-bit MLX model quantization and benchmarking on Apple Silicon... Publishing [95 open-weight models](https://huggingface.co/SirSahOl) on Hugging Face Hub.
+- **Production Edge & Distributed Infrastructure** — [Platform Core](https://sirsahol.github.io/projects/platform-core), [CTS Router](https://sirsahol.github.io/projects/cts-router): platform-core consolidates control-plane services onto a single-box VPS with zero host ports published and Docker...
+- **Background OS Automation & Developer Tooling** — [Silicon-Grounder](https://sirsahol.github.io/projects/silicon-grounder), [Station](https://sirsahol.github.io/projects/station): silicon-grounder introduces single-device virtual display coexistence for macOS background automation without mouse...
+- **Autonomous Agent Operations** — [Campaign Engine](https://sirsahol.github.io/projects/campaign-engine), [ADK Demo](https://sirsahol.github.io/projects/adk-demo): campaign-engine decouples core campaign orchestration from industry verticals, ad-network quirks, AI/media execution...
+- **Full-Stack Web Platforms** — [Access PHS](https://sirsahol.github.io/projects/accessphs-webapp), [CTS Motion Factory](https://sirsahol.github.io/projects/cts-motion): accessphs-webapp combines corporate marketing website with multi-tenant healthcare administration portal.
 
 ---
 
 ### Selected Systems
 
-| System | Role & Scope | Architecture & Delivery |
-|:---|:---|:---|
+| System | Domain | Role & Scope | Architecture & Delivery |
+|:---|:---|:---|:---|
+| [MLX Foundry](https://sirsahol.github.io/projects/mlx-foundry) | `edge-ml` | Author / Lead | mlx-foundry delivers automated 4-bit, 8-bit, and 16-bit MLX model quantization and benchmarking on Apple Silicon... |
+| [Platform Core](https://sirsahol.github.io/projects/platform-core) | `infrastructure` | Architect / Lead | platform-core consolidates control-plane services onto a single-box VPS with zero host ports published and Docker... |
+| [CTS Router](https://sirsahol.github.io/projects/cts-router) | `infrastructure` | Architect / Lead | cts-router integrates dual-currency settlement supporting Paystack NGN checkout and native on-chain BIP-84 SegWit... |
+| [Silicon-Grounder](https://sirsahol.github.io/projects/silicon-grounder) | `tooling` | Author / Lead | silicon-grounder introduces single-device virtual display coexistence for macOS background automation without mouse... |
+| [AI Benchmark Tracker](https://sirsahol.github.io/projects/ai-benchmark-tracker) | `edge-ml` | Author / Lead | ai-benchmark-tracker tracks 32 frontier models across 16 benchmarks including SWE-Bench Verified, GPQA Diamond, and... |
+| [Campaign Engine](https://sirsahol.github.io/projects/campaign-engine) | `agent-ops` | Architect / Lead | campaign-engine decouples core campaign orchestration from industry verticals, ad-network quirks, AI/media execution... |
+| [Station](https://sirsahol.github.io/projects/station) | `tooling` | Author / Lead | station provides unified umbrella cli and developer workstation orchestrator. |
+| [Cloud Image Pipeline](https://sirsahol.github.io/projects/cloud-image-pipeline) | `edge-ml` | Author / Lead | cloud-image-pipeline enforces an out-of-band spend watchdog and a 45-second SSH allocation SLA across Gemini and... |
 
 Detailed architecture specifications, system topography, and verified claims available at [sirsahol.github.io](https://sirsahol.github.io).
